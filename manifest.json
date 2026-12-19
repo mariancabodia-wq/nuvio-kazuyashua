@@ -1,14 +1,14 @@
 {
   "manifestVersion": 1,
   "name": "KazuyaShua (RO)",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Romanian-subtitled anime torrents from KazuyaShuu (Nyaa)",
   "providers": [
     {
       "id": "kazuyashua",
       "name": "KazuyaShua",
       "description": "KazuyaShuu Nyaa RSS (RoSub)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Personal",
       "supportedTypes": [
         "movie",
@@ -44,7 +44,7 @@
       "id": "kazuyashua",
       "name": "KazuyaShua",
       "description": "KazuyaShuu Nyaa RSS (RoSub)",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Personal",
       "supportedTypes": [
         "movie",

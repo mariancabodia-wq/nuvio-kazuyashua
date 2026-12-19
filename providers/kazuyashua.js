@@ -263,6 +263,7 @@ function getStreams(tmdbId, mediaType, seasonNum, episodeNum) {
           title: it.rawTitle + '\n' + info,
           description: info,
           quality: it.quality || '1080p',
+          url: 'magnet:?xt=urn:btih:' + it.infoHash + '&dn=' + encodeURIComponent(it.rawTitle) + '&tr=http%3A%2F%2Fnyaa.tracker.wf%3A7777%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce',
           infoHash: it.infoHash,
           sources: ['dht:' + it.infoHash]
         });
